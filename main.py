@@ -27,7 +27,7 @@ class Preprocessor:
 
     # function to remove the target column of the DataFrame.
     def removeTargetColumn(self):
-        print("Columns\U0001F447\n")
+        print("Columns\n")
         for column in self.data.columns.values:
             print(column, end = "  ")
         
@@ -40,12 +40,12 @@ class Preprocessor:
                 try:
                     self.data.drop([column], axis = 1, inplace = True)
                 except KeyError:
-                    print("No column present with this name. Try again......\U0001F974")
+                    print("No column present with this name. Try again......")
                     continue
-                print("Done.......\U0001F601")
+                print("Done.......")
                 break
             else:
-                print("Try again with the correct column name...\U0001F974")
+                print("Try again with the correct column name...")
         return
     
     def printData(self):
@@ -55,7 +55,7 @@ class Preprocessor:
     def preprocessorMain(self):
         self.removeTargetColumn()
         while(1):
-            print("\nTasks (Preprocessing)\U0001F447\n")
+            print("\nTasks (Preprocessing)\n")
             for task in self.tasks:
                 print(task)
 
@@ -63,7 +63,7 @@ class Preprocessor:
                 try:
                     choice = int(input("\nWhat do you want to do? (Press -1 to exit):  "))
                 except ValueError:
-                    print("Integer Value required. Try again.....\U0001F974")
+                    print("Integer Value required. Try again.....")
                     continue
                 break
 
@@ -95,7 +95,7 @@ class Preprocessor:
                 Download(self.data).download()
             
             else:
-                print("\nWrong Integer value!! Try again..\U0001F974")
+                print("\nWrong Integer value!! Try again..")
 
 # obj is the object of our Preprocessor class(main class).
 obj = Preprocessor()
